@@ -1,6 +1,7 @@
 # Zarpelongabi
 Olá, eu sou Gabriel Zarpelon do Nascimento
-Sobre mim
+
+Sobre mim:
 
 Sou um desenvolvedor e criador de projetos focado em aplicativos mobile, interfaces modernas e experiências visuais criativas. Gosto de unir tecnologia, design e criatividade para desenvolver sistemas funcionais e visualmente marcantes.
 
